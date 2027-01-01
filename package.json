@@ -104,7 +104,7 @@
     "@biomejs/biome": "^2.6.9",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.13",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5"
   }
